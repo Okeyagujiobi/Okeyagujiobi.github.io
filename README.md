@@ -48,5 +48,6 @@ I am interested in opportunities and research collaborations that bring together
 
 • Availability: Open to opportunities across the UK, Canada and international remote teams
 
-• LinkedIn: https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/
+
+• LinkedIn: - **LinkedIn:** [View my LinkedIn profile](https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/)
 
