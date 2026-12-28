@@ -49,5 +49,11 @@ I am interested in opportunities and research collaborations that bring together
 • Availability: Open to opportunities across the UK, Canada and international remote teams
 
 
-• LinkedIn: - **LinkedIn:** [View my LinkedIn profile](https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/)
+## 🔗 Connect With Me
+
+- **Location:** United Kingdom
+- **Availability:** UK, Canada and international remote teams
+- **LinkedIn:** [Professional Profile](https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/)
+- **GitHub:** [Technical & Research Portfolio](https://github.com/Okeyagujiobi)
+- **Research:** [Biomedical AI Portfolio](https://github.com/Okeyagujiobi/biomedical-ai-portfolio)
 
