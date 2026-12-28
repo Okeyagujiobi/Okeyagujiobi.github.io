@@ -50,10 +50,11 @@ My interest in artificial intelligence developed from my engineering background 
 ## 🏅 Professional Registrations, Memberships & Certifications
 
 - COREN-Registered Electrical Engineer
-- Professional Member, British Computer Society (MBCS)
+- Professional Member, British Computer Society (MBCS) — [Professional Membership Badge](https://bcs.digitalmembership.co.uk/resources/img/pin-professional.jpg)
 - Member, Nigerian Society of Engineers (MNSE)
-- Microsoft Certified: Azure AI Fundamentals (AI-900)
-- [BCS Digital Badge — Microsoft AI Fundamentals (Level 5 Accredited Programme)](https://www.bcs.org/validate-your-digital-badge/?credential=80c234fc-17be-4d55-9eff-1edcc9fd6128)
+- [Microsoft Certified: Azure AI Fundamentals (AI-900)](https://www.credly.com/badges/26f486cc-95ce-4ec7-ae1f-e027ae5a0a72/linked_in_profile)
+- [BCS Level 5 Accredited Microsoft AI Fundamentals — Digital Badge](https://www.bcs.org/validate-your-digital-badge/?credential=80c234fc-17be-4d55-9eff-1edcc9fd6128)
+
 
 ## 🤝 Professional & Research Opportunities
 
