@@ -1,6 +1,6 @@
 # Okey Vitus Agujiobi, MSc, BEng, MBCS, MNSE
 
-**ML/RL Research Engineer | Electrical & Electronic Engineer | Biomedical AI, Medical Imaging & Industrial AI**
+**ML/RL Research Engineer [Contract] | Electrical & Electronic Engineer | Biomedical AI, Medical Imaging & Industrial AI**
 
 ## 👨‍💻 About Me
 
@@ -20,6 +20,8 @@ My interest in artificial intelligence developed from my engineering background 
 - **Modelling:** Medical image preprocessing, feature extraction, convolutional neural networks (CNNs), VGG16 transfer learning, classical machine learning algorithms and ensemble stacking.
 - **Research Evaluation:** Comparative assessment of predictive performance across different machine learning and deep learning approaches.
 - **Further Research Interests:** Model generalisation, patient-level validation, probability calibration, uncertainty estimation and explainable AI (XAI) for reliable clinical decision support.
+
+This research forms the foundation of my continuing interest in biomedical AI, medical image analysis and reliable AI-assisted decision support.
 
 ## 🔬 Research Interests
 
@@ -44,28 +46,31 @@ My interest in artificial intelligence developed from my engineering background 
 
 ## 📜 Education
 
-- **MSc Data Science and Artificial Intelligence (Distinction)** — Edge Hill University, United Kingdom
-- **BEng Electrical and Electronic Engineering (Second Class Upper)** — Enugu State University of Science and Technology, Nigeria
+- **MSc Data Science and Artificial Intelligence (Distinction)**  
+  Edge Hill University, United Kingdom
+
+- **BEng Electrical and Electronic Engineering (Second Class Upper)**  
+  Enugu State University of Science and Technology, Nigeria
 
 ## 🏅 Professional Registrations, Memberships & Certifications
 
-- COREN-Registered Electrical Engineer
-- Professional Member, British Computer Society (MBCS) — [Professional Membership Badge](https://bcs.digitalmembership.co.uk/resources/img/pin-professional.jpg)
-- Member, Nigerian Society of Engineers (MNSE)
-- [Microsoft Certified: Azure AI Fundamentals (AI-900)](https://www.credly.com/badges/26f486cc-95ce-4ec7-ae1f-e027ae5a0a72/linked_in_profile)
-- [BCS Level 5 Accredited Microsoft AI Fundamentals — Digital Badge](https://www.bcs.org/validate-your-digital-badge/?credential=80c234fc-17be-4d55-9eff-1edcc9fd6128)
-
+- **COREN-Registered Electrical Engineer**
+- **Professional Member, British Computer Society (MBCS)** — [Professional Membership Pin](https://bcs.digitalmembership.co.uk/resources/img/pin-professional.jpg)
+- **Member, Nigerian Society of Engineers (MNSE)**
+- **Microsoft Certified: Azure AI Fundamentals (AI-900)** — [Verify Credential](https://www.credly.com/badges/26f486cc-95ce-4ec7-ae1f-e027ae5a0a72/linked_in_profile)
+- **BCS Level 5 Accredited Programme: Microsoft AI Fundamentals** — [Verify Digital Badge](https://www.bcs.org/validate-your-digital-badge/?credential=80c234fc-17be-4d55-9eff-1edcc9fd6128)
 
 ## 🤝 Professional & Research Opportunities
 
-I am interested in opportunities and research collaborations that bring together artificial intelligence and engineering, particularly in biomedical imaging, healthcare technology, aerospace, energy and advanced manufacturing.
+I am interested in professional opportunities and research collaborations that bring together artificial intelligence and engineering, particularly in biomedical imaging, healthcare technology, aerospace, energy and advanced manufacturing.
 
 I welcome collaboration with engineers, researchers and academic institutions working on applied AI, model reliability and intelligent engineering systems.
 
 ## 🔗 Connect With Me
 
 - **Location:** United Kingdom
-- **Availability:** UK, Canada and international remote teams
+- **Availability:** Open to opportunities across the UK, Canada and international remote teams
 - **LinkedIn:** [Professional Profile](https://www.linkedin.com/in/okey-vitus-agujiobi-msc-beng-mbcs-mnse-a02160b2/)
 - **GitHub:** [Technical & Research Portfolio](https://github.com/Okeyagujiobi)
+- **Personal Website:** [Professional & Academic Portfolio](https://okeyagujiobi.github.io/)
 - **Research:** [Biomedical AI Portfolio](https://github.com/Okeyagujiobi/biomedical-ai-portfolio)
