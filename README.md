@@ -42,13 +42,6 @@ Edge Hill University, United Kingdom • Research Approach: Machine learning and
 
 I am interested in opportunities and research collaborations that bring together artificial intelligence and engineering, particularly in biomedical imaging, healthcare technology, aerospace, energy and advanced manufacturing. I welcome collaboration with engineers, researchers and academic institutions working on applied AI, model reliability and intelligent engineering systems.
 
-🔗 Connect With Me:
-
-• Location: United Kingdom
-
-• Availability: Open to opportunities across the UK, Canada and international remote teams
-
-
 ## 🔗 Connect With Me
 
 - **Location:** United Kingdom
