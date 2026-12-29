@@ -23,6 +23,13 @@ My interest in artificial intelligence developed from my engineering background 
 
 This research forms the foundation of my continuing interest in biomedical AI, medical image analysis and reliable AI-assisted decision support.
 
+### Published Biomedical AI Research Portfolio
+
+[**Explore the Biomedical AI Research Portfolio on GitHub**](https://github.com/Okeyagujiobi/biomedical-ai-portfolio)
+
+Building on my MSc research, my independent research engineering extension investigates group-aware validation, data leakage prevention, nested ensemble modelling, probability calibration and model reliability. The repository includes six research notebooks, modular Python implementations, reproducible synthetic benchmarks and methodological documentation. All 20 automated tests and three subtests passed. These public demonstrations assess methodology rather than establish clinical diagnostic effectiveness.
+
+
 ## 🔬 Research Interests
 
 - Machine Learning and Reinforcement Learning (RL)
